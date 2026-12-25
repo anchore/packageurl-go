@@ -21,7 +21,7 @@ on:
 
 jobs:
   version-available:
-    uses: anchore/workflows/.github/workflows/check-version-available.yaml@4f25313f96311410cad4173f74617654a3e46d48 # v0.3.0
+    uses: anchore/workflows/.github/workflows/check-version-available.yaml@193ff27482c8195711d7acbb189c138971a5e68c # v0.8.1
     permissions:
       contents: read # for listing tags
     with:
